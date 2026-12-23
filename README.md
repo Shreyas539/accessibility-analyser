@@ -94,7 +94,7 @@ The application follows a frontend-backend architecture.
 ### 1. Clone the Repository
 
 ```bash
-[git clone https://github.com/Shreyas539/accessibility-analyser.git](https://github.com/Shreyas539/accessibility-analyser.git)
+git clone https://github.com/Shreyas539/accessibility-analyser.git
 cd accessibility-analyser
 ```
 
